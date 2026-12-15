@@ -23,6 +23,7 @@
 - [practice-01](practice-01/): BIOS/UEFI в Lenovo BIOS Simulator Center (10 задач)
 - [practice-02](practice-02/): системы ввода-вывода и интерфейсы (5 задач)
 - [practice-03](practice-03/): аппаратная диагностика ПК в симуляторе (3 сценария: RAM, GPU, PSU)
+- [practice-04](practice-04/): аналоговый датчик с контролем отказа и сигнализацией (Arduino, Wokwi) + график на Python
 
 ## Другое
 
